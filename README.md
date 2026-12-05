@@ -1,4 +1,4 @@
-# Recurrly
+# Recurrly (To be Continued?)
 
 Recurrly is an Expo/React Native subscription-tracking app prototype. The current
 home screen presents a user's balance, upcoming renewals, and subscription cards
